@@ -122,6 +122,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/AlibaAslam/LEETCODE-/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2418-sort-the-people](https://github.com/AlibaAslam/LEETCODE-/tree/main/2418-sort-the-people/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AlibaAslam/LEETCODE-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
@@ -478,6 +479,7 @@
 | [2032-two-out-of-three](https://github.com/AlibaAslam/LEETCODE-/tree/main/2032-two-out-of-three/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/AlibaAslam/LEETCODE-/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2418-sort-the-people](https://github.com/AlibaAslam/LEETCODE-/tree/main/2418-sort-the-people/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AlibaAslam/LEETCODE-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
@@ -553,6 +555,7 @@
 | [1748-sum-of-unique-elements](https://github.com/AlibaAslam/LEETCODE-/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2029-stone-game-ix](https://github.com/AlibaAslam/LEETCODE-/tree/main/2029-stone-game-ix/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/AlibaAslam/LEETCODE-/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AlibaAslam/LEETCODE-/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AlibaAslam/LEETCODE-/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
