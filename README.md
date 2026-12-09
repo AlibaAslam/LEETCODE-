@@ -141,6 +141,7 @@
 | [3151-special-array-i](https://github.com/AlibaAslam/LEETCODE-/tree/main/3151-special-array-i/) | Easy |
 | [3379-transformed-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/3379-transformed-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AlibaAslam/LEETCODE-/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/AlibaAslam/LEETCODE-/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3674-minimum-operations-to-equalize-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/3674-minimum-operations-to-equalize-array/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/AlibaAslam/LEETCODE-/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AlibaAslam/LEETCODE-/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
@@ -487,6 +488,7 @@
 | [3005-count-elements-with-maximum-frequency](https://github.com/AlibaAslam/LEETCODE-/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3046-split-the-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/3046-split-the-array/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AlibaAslam/LEETCODE-/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/AlibaAslam/LEETCODE-/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AlibaAslam/LEETCODE-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -533,6 +535,7 @@
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/AlibaAslam/LEETCODE-/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/AlibaAslam/LEETCODE-/tree/main/2706-buy-two-chocolates/) | Easy |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/AlibaAslam/LEETCODE-/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
