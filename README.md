@@ -135,6 +135,7 @@
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/AlibaAslam/LEETCODE-/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/AlibaAslam/LEETCODE-/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/AlibaAslam/LEETCODE-/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
+| [2815-max-pair-sum-in-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2815-max-pair-sum-in-an-array/) | Easy |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AlibaAslam/LEETCODE-/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
@@ -485,6 +486,7 @@
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AlibaAslam/LEETCODE-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/AlibaAslam/LEETCODE-/tree/main/2465-number-of-distinct-averages/) | Easy |
 | [2540-minimum-common-value](https://github.com/AlibaAslam/LEETCODE-/tree/main/2540-minimum-common-value/) | Easy |
+| [2815-max-pair-sum-in-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2815-max-pair-sum-in-an-array/) | Easy |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/AlibaAslam/LEETCODE-/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
