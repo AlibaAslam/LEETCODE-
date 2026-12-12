@@ -120,6 +120,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2200-find-all-k-distant-indices-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/AlibaAslam/LEETCODE-/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
