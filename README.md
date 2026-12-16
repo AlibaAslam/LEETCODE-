@@ -74,6 +74,7 @@
 | [0954-array-of-doubled-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/AlibaAslam/LEETCODE-/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AlibaAslam/LEETCODE-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1051-height-checker](https://github.com/AlibaAslam/LEETCODE-/tree/main/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/AlibaAslam/LEETCODE-/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/AlibaAslam/LEETCODE-/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -537,6 +538,7 @@
 | [0881-boats-to-save-people](https://github.com/AlibaAslam/LEETCODE-/tree/main/0881-boats-to-save-people/) | Medium |
 | [0948-bag-of-tokens](https://github.com/AlibaAslam/LEETCODE-/tree/main/0948-bag-of-tokens/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/0954-array-of-doubled-pairs/) | Medium |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1537-get-the-maximum-score](https://github.com/AlibaAslam/LEETCODE-/tree/main/1537-get-the-maximum-score/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/AlibaAslam/LEETCODE-/tree/main/1903-largest-odd-number-in-string/) | Easy |
