@@ -276,6 +276,7 @@
 | [3467-transform-array-by-parity](https://github.com/AlibaAslam/LEETCODE-/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AlibaAslam/LEETCODE-/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/AlibaAslam/LEETCODE-/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AlibaAslam/LEETCODE-/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Dynamic Programming
@@ -352,6 +353,7 @@
 | [3340-check-balanced-string](https://github.com/AlibaAslam/LEETCODE-/tree/main/3340-check-balanced-string/) | Easy |
 | [3499-maximize-active-section-with-trade-i](https://github.com/AlibaAslam/LEETCODE-/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AlibaAslam/LEETCODE-/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/AlibaAslam/LEETCODE-/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -503,6 +505,7 @@
 | [3046-split-the-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/3046-split-the-array/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AlibaAslam/LEETCODE-/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/AlibaAslam/LEETCODE-/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AlibaAslam/LEETCODE-/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -551,6 +554,7 @@
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/AlibaAslam/LEETCODE-/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/AlibaAslam/LEETCODE-/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/AlibaAslam/LEETCODE-/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -575,6 +579,7 @@
 | [3046-split-the-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/3046-split-the-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AlibaAslam/LEETCODE-/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/AlibaAslam/LEETCODE-/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlibaAslam/LEETCODE-/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
