@@ -133,6 +133,7 @@
 | [2446-determine-if-two-events-have-conflict](https://github.com/AlibaAslam/LEETCODE-/tree/main/2446-determine-if-two-events-have-conflict/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/AlibaAslam/LEETCODE-/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AlibaAslam/LEETCODE-/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/AlibaAslam/LEETCODE-/tree/main/2540-minimum-common-value/) | Easy |
 | [2562-find-the-array-concatenation-value](https://github.com/AlibaAslam/LEETCODE-/tree/main/2562-find-the-array-concatenation-value/) | Easy |
@@ -269,6 +270,7 @@
 | [2418-sort-the-people](https://github.com/AlibaAslam/LEETCODE-/tree/main/2418-sort-the-people/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AlibaAslam/LEETCODE-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/AlibaAslam/LEETCODE-/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/AlibaAslam/LEETCODE-/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/AlibaAslam/LEETCODE-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/AlibaAslam/LEETCODE-/tree/main/3467-transform-array-by-parity/) | Easy |
@@ -492,6 +494,7 @@
 | [2418-sort-the-people](https://github.com/AlibaAslam/LEETCODE-/tree/main/2418-sort-the-people/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/AlibaAslam/LEETCODE-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/AlibaAslam/LEETCODE-/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/AlibaAslam/LEETCODE-/tree/main/2540-minimum-common-value/) | Easy |
 | [2815-max-pair-sum-in-an-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/2815-max-pair-sum-in-an-array/) | Easy |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AlibaAslam/LEETCODE-/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
