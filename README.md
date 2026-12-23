@@ -19,6 +19,7 @@
 | [0075-sort-colors](https://github.com/AlibaAslam/LEETCODE-/tree/main/0075-sort-colors/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/AlibaAslam/LEETCODE-/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0088-merge-sorted-array](https://github.com/AlibaAslam/LEETCODE-/tree/main/0088-merge-sorted-array/) | Easy |
+| [0118-pascals-triangle](https://github.com/AlibaAslam/LEETCODE-/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AlibaAslam/LEETCODE-/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0134-gas-station](https://github.com/AlibaAslam/LEETCODE-/tree/main/0134-gas-station/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/AlibaAslam/LEETCODE-/tree/main/0149-max-points-on-a-line/) | Hard |
@@ -286,6 +287,7 @@
 | [0055-jump-game](https://github.com/AlibaAslam/LEETCODE-/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/AlibaAslam/LEETCODE-/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/AlibaAslam/LEETCODE-/tree/main/0070-climbing-stairs/) | Easy |
+| [0118-pascals-triangle](https://github.com/AlibaAslam/LEETCODE-/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AlibaAslam/LEETCODE-/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/AlibaAslam/LEETCODE-/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/AlibaAslam/LEETCODE-/tree/main/0213-house-robber-ii/) | Medium |
